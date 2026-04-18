@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Joyeria Lujo Parisino</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="shortcut icon" href="https://marketplace.canva.com/EAFC1jjDR8A/1/0/1600w/canva-logo-joyer%C3%ADa-de-lujo-alta-gamma-elegante-negro-y-dorado-3pGfaiDNiTc.jpg">
+
+</head>
+<body>
+
+<header class="fixed">
+  <img src="https://marketplace.canva.com/EAFC1jjDR8A/1/0/1600w/canva-logo-joyer%C3%ADa-de-lujo-alta-gamma-elegante-negro-y-dorado-3pGfaiDNiTc.jpg" class="logo-img">
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="catalogo.html">Catálogo</a></li>
+      <li><a href="galeria.html">Galería</a></li>
+      <li><a href="compra.html">Comprar</a></li>
+      <li>
+        <select onchange="if(this.value) alert('Sede: ' + this.value)">
+          <option value="">Sedes</option>
+          <option>Medellín</option>
+          <option>Bogotá</option>
+          <option>Barranquilla</option>
+        </select>
+      </li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="overlay"></div>
+  <div class="contenido">
+    <h1>JOYERIA LUJO PARISINO</h1>
+    <p>Elegancia que brilla ✨</p>
+    <a href="catalogo.html" class="btn">Ver Catálogo</a>
+  </div>
+  <div class="formulario">
+    <h2>CONTACTO</h2>
+    <input type="text" placeholder="Tu nombre">
+    <input type="email" placeholder="Tu correo">
+    <button onclick="alert('¡Mensaje enviado!')">Enviar</button>
+  </div>
+</section>
+
+</body>
+</html>
